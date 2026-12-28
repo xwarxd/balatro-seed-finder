@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/icon.png" alt="Balatro Seed Finder icon" width="110">
+</p>
+
 # Balatro Seed Finder
 
 Tell it which jokers, cards, vouchers or tags you want early in a Balatro run, and it finds seeds that have them. It works on your PC and on Android, and the search runs on your own device.
