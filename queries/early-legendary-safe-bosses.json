@@ -1,0 +1,13 @@
+{
+  "wants": [
+    { "any": ["Perkeo", "Triboulet", "Yorick", "Chicot", "Canio"], "byAnte": 2, "required": true },
+    { "any": ["Blueprint", "Brainstorm"], "byAnte": 4 },
+    { "any": ["Negative Tag"], "byAnte": 3 }
+  ],
+  "minMatches": 2,
+  "maxAnte": 4,
+  "lookIn": { "shop": true, "packs": true, "vouchers": true, "tags": true },
+  "avoidBosses": ["The Needle", "The Psychic"],
+  "seeds": { "mode": "random", "count": 500000 },
+  "maxResults": 10
+}

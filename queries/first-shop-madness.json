@@ -1,0 +1,9 @@
+{
+  "wants": [
+    { "any": ["Madness"], "byAnte": 1, "byShop": 1 }
+  ],
+  "maxAnte": 1,
+  "lookIn": { "shop": true, "packs": false, "vouchers": false, "tags": false },
+  "seeds": { "mode": "numeric", "start": 1, "count": 100000 },
+  "maxResults": 10
+}

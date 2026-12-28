@@ -1,0 +1,16 @@
+{
+  "wants": [
+    { "any": ["DNA"] },
+    { "any": ["Glass Joker"] },
+    { "any": ["Blueprint", "Brainstorm"] }
+  ],
+  "minMatches": 2,
+  "maxAnte": 4,
+  "rerolls": 0,
+  "shopSlots": 2,
+  "lookIn": { "shop": true, "packs": true, "vouchers": true, "tags": false },
+  "gated": "realistic",
+  "avoidBosses": [],
+  "seeds": { "mode": "numeric", "start": 1, "count": 1000000 },
+  "maxResults": 20
+}

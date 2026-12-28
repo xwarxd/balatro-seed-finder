@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Balatro Seed Finder</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Balatro Seed Finder</h1>
+      <p class="sub">Find seeds with the jokers, legendaries, cards, vouchers and tags you want. Everything runs on your computer.</p>
+    </div>
+    <div id="engine-info" class="engine-info"></div>
+  </header>
+  <main id="app">
+    <section class="panel query" id="query"></section>
+    <section class="panel results">
+      <div id="status"></div>
+      <div id="results"></div>
+      <div id="detail"></div>
+    </section>
+  </main>
+  <script src="../engine/generated/analyzer.js"></script>
+  <script src="../engine/finder.js"></script>
+  <script src="../engine/coordinator.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

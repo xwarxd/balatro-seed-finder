@@ -1,0 +1,17 @@
+{
+  "name": "balatro-seed-finder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Search Balatro seeds for any combination of jokers, legendaries, consumables, vouchers and tags. Runs locally.",
+  "scripts": {
+    "setup": "node tools/build-engine.js",
+    "start": "node server.js",
+    "search": "node cli/search.js",
+    "inspect": "node cli/inspect.js",
+    "build:apk": "node tools/build-apk.js",
+    "sync:mobile": "node tools/build-apk.js --sync"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
